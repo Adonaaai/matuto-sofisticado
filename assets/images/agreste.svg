@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 210" fill="none" stroke="#dd7b3c" stroke-linejoin="round">
+  <defs>
+    <pattern id="hachura" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M-2 7 7-2M4 8l5-5" stroke-width="1.6"/>
+    </pattern>
+    <pattern id="sombra" width="13" height="7" patternUnits="userSpaceOnUse">
+      <path d="M0 0h10l-9 1m2 3h10M0 4h1"/>
+    </pattern>
+    <path id="raios" stroke-width="1.6" d="M0-38v-50M5-38l4-28m1 30 10-39m-6 40 9-22m-4 24 18-31m-14 34 24-30m-20 33 35-35"/>
+    <g id="mandacaru">
+      <path stroke-width="2" d="M-6 0q-2-23-1-46-27 1-29-23l-1-29q6-12 10 0l1 24q0 16 19 13l-1-65q7-17 13-2l1 47q15 2 16-12l2-19q5-10 9 1l-1 26Q29-67 6-66L7 0Z"/>
+      <path d="M0-129Q-3-48-1 0m4-118L3-4m-7-108-1 83m-27-69q-4 40 9 41l15 3m-16 0 15 4m36-61q2 37-19 34m23-24q0 29-21 30"/>
+    </g>
+    <g id="folhas" fill="url(#hachura)">
+      <path d="M0 0Q-12-27-41-33q17-1 30 11l-17-30q9 4 21 20l4-33 6 33q11-20 26-26L11-26q13-14 28-12L16-16l33-7Q18-10 15 0Z"/>
+    </g>
+    <g id="casa" fill="#25130d" stroke-width="1.8">
+      <path d="M0 0v-16l13-12 30 1 12 11V0Z"/>
+      <path fill="url(#hachura)" d="m13-28 13 13h29L43-27Zm12 13V0h30v-15Z"/>
+      <path d="M9 0v-10h6V0m19-9h4v4h-4zm10 0h4v4h-4z"/>
+    </g>
+  </defs>
+  <!-- Sol, serras e casario -->
+  <g transform="translate(494 154)">
+    <circle r="33" stroke-width="3"/><circle r="29" fill="url(#sombra)"/>
+    <use href="#raios"/><use href="#raios" transform="rotate(45)"/><use href="#raios" transform="rotate(-45)"/><use href="#raios" transform="rotate(-90)"/>
+  </g>
+  <g stroke-width="2">
+    <path d="M237 77q9-3 17 5 5-11 16-11m19-18q7-2 12 5 6-10 16-9m-31 41q8-2 11 3 4-8 11-8m302-17q8-2 15 5 5-10 14-10"/>
+    <path fill="#28150f" d="M0 138Q101 80 222 127T378 140c66-18 96 24 158 7s94-39 131-34 111 53 173 40 145-24 220-10v68H0Z"/>
+    <path d="M181 120q116 50 200 26t163 6c62-16 102-52 165-18l48 16m-219 9c52-10 101-61 192-10m-167 11c62-16 69-30 125-20m-242 18q-32-12-80 0"/>
+    <path fill="url(#hachura)" d="M0 117q86 12 131 44t224 2c93-21 146 33 230 7s151-37 222-12 124-5 253-4v56H0Z"/>
+    <path fill="#26120a" d="M0 146c81-39 195-40 303 6 127 61 200 9 308 16s249 31 449-11v55H0Z"/>
+    <path d="M0 155c100-44 206-37 283 0s112 37 191 30m-330-53q54-4 144 32t204 27c115-22 233-2 264-3M174 142q30-2 116 29t186 27m-247-39q99 41 146 40"/>
+  </g>
+  <use href="#casa" transform="translate(347 176) scale(.7)"/>
+  <use href="#casa" transform="translate(288 164) scale(-.86 .86)"/>
+  <use href="#casa" transform="translate(660 169) scale(.92)"/>
+  <use href="#casa" transform="translate(736 176) scale(-.69 .69)"/>
+  <g transform="translate(600 165)" fill="#26120a" stroke-width="2">
+    <path d="M0 0v-53l10-19 9 20v14l12-8 15 17v29Z"/>
+    <path fill="url(#hachura)" d="M46 0v-29L31-46l32 2 18 16V0Z"/>
+    <path d="M0-52h19M0-32h46M10-72v-13m-6 6h12M6-38v-7q4-6 7 0v7ZM6 0v-19q4-8 7 0V0m12 0v-19q6-11 12 0V0"/>
+  </g>
+  <path fill="#25120c" stroke-width="2" d="M0 174q111-27 226 7t289 1 214-15 331-39v82H0Z"/>
+  <path fill="url(#sombra)" d="M0 186q96-28 251 9t268-6 221-14q213 11 320-36v72H0Z"/>
+  <use href="#mandacaru" transform="translate(54 182) scale(1.27)"/>
+  <use href="#mandacaru" transform="translate(148 178) scale(.56)"/>
+  <use href="#mandacaru" transform="translate(792 182) scale(.73)"/>
+  <use href="#folhas" transform="translate(83 199)"/>
+  <use href="#folhas" transform="translate(165 185) scale(.48)"/>
+  <use href="#folhas" transform="translate(852 185) scale(1.2)"/>
+  <use href="#folhas" transform="translate(559 190) scale(.4)"/>
+  <path d="M0 199q106-18 229 5m250 3q159-36 328-12m-252 10q114-25 266-6m-185 6q87-12 202 2" stroke-width="3"/>
+</svg>
